@@ -186,6 +186,42 @@ body {
     line-height: 1.5;
 }
 
+.gallery--wide {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery__image--wide {
+    height: 380px;
+}
+
+.gallery__content--wide {
+    min-height: 125px;
+}
+
+.gallery__actions {
+    width: calc(100% - 48px);
+    max-width: 1400px;
+    margin: -32px auto 64px;
+    display: flex;
+    justify-content: center;
+}
+
+.gallery__button {
+    display: inline-block;
+    padding: 14px 22px;
+    border: 1px solid #1f1f1f;
+    border-radius: 8px;
+    background: #1f1f1f;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.gallery__button:hover {
+    background: #000000;
+}
+
 .newsletter {
     width: 100%;
     background: #dcdcdc;
@@ -310,6 +346,19 @@ body {
 
     .gallery__image {
         height: 320px;
+    }
+
+    .gallery--wide {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery__image--wide {
+        height: 320px;
+    }
+
+    .gallery__actions {
+        width: calc(100% - 32px);
+        margin: -32px auto 48px;
     }
 
     .newsletter__content {

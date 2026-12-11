@@ -374,18 +374,51 @@ body {
     font-size: 14px;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1024px) {
     .header__container {
-        height: 64px;
-        padding: 0 16px;
+        gap: 20px;
     }
 
     .header__nav {
-        display: none;
+        gap: 18px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .newsletter__content {
+        gap: 32px;
+    }
+
+    .footer__container {
+        gap: 32px;
+    }
+}
+
+@media (max-width: 720px) {
+    .header__container {
+        height: auto;
+        min-height: 64px;
+        padding: 0 16px;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .header__nav {
+        order: 1;
+        width: 100%;
+        margin: 0;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 12px 20px;
     }
 
     .header__button {
         margin-left: auto;
+        padding: 10px 14px;
     }
 
     .hero {
@@ -394,18 +427,22 @@ body {
     }
 
     .hero__image {
-        height: 520px;
+        height: clamp(240px, 68vw, 420px);
         border-radius: 12px;
     }
 
     .hero__content {
-        left: 24px;
-        right: 24px;
-        bottom: 32px;
+        width: calc(100% - 32px);
+        margin: 0 auto 40px;
+        padding: 28px 24px;
     }
 
     .hero__title {
-        font-size: 38px;
+        font-size: clamp(32px, 8vw, 42px);
+    }
+
+    .hero__title br {
+        display: none;
     }
 
     .hero__text {
@@ -419,7 +456,7 @@ body {
     }
 
     .gallery__image {
-        height: 320px;
+        height: clamp(220px, 70vw, 320px);
     }
 
     .gallery--wide {
@@ -427,7 +464,7 @@ body {
     }
 
     .gallery__image--wide {
-        height: 320px;
+        height: clamp(220px, 70vw, 320px);
     }
 
     .gallery__actions {

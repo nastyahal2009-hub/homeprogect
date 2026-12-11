@@ -78,6 +78,22 @@ body {
     background: #000000;
 }
 
+.hero {
+    width: calc(100% - 48px);
+    max-width: 1400px;
+    margin: 24px auto;
+}
+
+.hero__image {
+    width: 100%;
+    height: min(72vh, 720px);
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 16px;
+    filter: grayscale(100%) contrast(1.08);
+}
+
 @media (max-width: 720px) {
     .header__container {
         height: 64px;
@@ -90,5 +106,15 @@ body {
 
     .header__button {
         margin-left: auto;
+    }
+
+    .hero {
+        width: calc(100% - 32px);
+        margin: 16px auto;
+    }
+
+    .hero__image {
+        height: 520px;
+        border-radius: 12px;
     }
 }
